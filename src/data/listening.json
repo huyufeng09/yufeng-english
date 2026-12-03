@@ -1,0 +1,229 @@
+[
+  {
+    "id": "showing-up",
+    "title": "The Art of Showing Up",
+    "description": "A short reflection on motivation, habit, and beginning again.",
+    "level": "B2",
+    "category": "Mindset",
+    "accent": "美音",
+    "durationLabel": "约 28 秒",
+    "sentences": [
+      {
+        "id": "s1",
+        "text": "Consistency rarely announces itself.",
+        "translation": "坚持，很少会大张旗鼓地宣告自己的到来。"
+      },
+      {
+        "id": "s2",
+        "text": "It does not arrive with fireworks or applause.",
+        "translation": "它不会伴随着烟花或掌声出现。"
+      },
+      {
+        "id": "s3",
+        "text": "Instead, it looks like a page turned at night, or a sentence repeated on the way to class.",
+        "translation": "它更像是深夜里翻过的一页书，或是去上课路上反复念过的一句话。"
+      },
+      {
+        "id": "s4",
+        "text": "A little, but every day — that is the whole secret.",
+        "translation": "每天一点点——这就是全部的秘密。"
+      },
+      {
+        "id": "s5",
+        "text": "You do not need to feel motivated; you only need to begin.",
+        "translation": "你不需要先有动力，你只需要开始。"
+      },
+      {
+        "id": "s6",
+        "text": "And one day, you look up and realize the language has become part of you.",
+        "translation": "直到某一天抬头，你发现这门语言已经成为你的一部分。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What is the speaker's main idea?",
+        "options": [
+          "Talent is the key to lasting progress.",
+          "Small repeated actions quietly create lasting change.",
+          "We should wait until we feel motivated."
+        ],
+        "correctIndex": 1,
+        "explanation": "The speaker contrasts dramatic moments with quiet, repeated action."
+      },
+      {
+        "id": "q2",
+        "question": "According to the speaker, what do you need in order to begin?",
+        "options": [
+          "Perfect motivation.",
+          "More free time.",
+          "Simply the decision to start."
+        ],
+        "correctIndex": 2,
+        "explanation": "The speaker says you only need to begin; motivation is not a prerequisite."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "d1",
+        "sentenceId": "s4",
+        "answer": "A little, but every day — that is the whole secret.",
+        "hint": "注意 every day 和 whole secret。"
+      },
+      {
+        "id": "d2",
+        "sentenceId": "s5",
+        "answer": "You do not need to feel motivated; you only need to begin.",
+        "hint": "句子中间用分号连接两个完整分句。"
+      }
+    ]
+  },
+  {
+    "id": "quiet-morning",
+    "title": "A Quiet Morning in the City",
+    "description": "A brief scene of a city waking up, told through small details.",
+    "level": "B1",
+    "category": "Daily Life",
+    "accent": "美音",
+    "durationLabel": "约 25 秒",
+    "sentences": [
+      {
+        "id": "s1",
+        "text": "The city is quiet before seven in the morning.",
+        "translation": "早上七点之前，城市是安静的。"
+      },
+      {
+        "id": "s2",
+        "text": "A baker opens the door of a small shop, and the smell of fresh bread drifts into the street.",
+        "translation": "面包师打开一家小店的门，新鲜面包的香气飘到街上。"
+      },
+      {
+        "id": "s3",
+        "text": "A student waits for the first bus with a book in her hand.",
+        "translation": "一名学生手里拿着书，等待第一班公交车。"
+      },
+      {
+        "id": "s4",
+        "text": "For a few minutes, nobody seems to be in a hurry.",
+        "translation": "有那么几分钟，似乎没有人赶时间。"
+      },
+      {
+        "id": "s5",
+        "text": "Then the traffic lights change, the streets fill with sound, and the day begins.",
+        "translation": "随后红绿灯变换，街道充满声音，新的一天开始了。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "question": "When is the city described as quiet?",
+        "options": [
+          "Before seven in the morning.",
+          "Around noon.",
+          "Late at night."
+        ],
+        "correctIndex": 0,
+        "explanation": "The first sentence states that the city is quiet before seven."
+      },
+      {
+        "id": "q2",
+        "question": "What is the student doing?",
+        "options": [
+          "Buying bread.",
+          "Waiting for the first bus with a book.",
+          "Opening a small shop."
+        ],
+        "correctIndex": 1,
+        "explanation": "The student is waiting for the first bus and holding a book."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "d1",
+        "sentenceId": "s3",
+        "answer": "A student waits for the first bus with a book in her hand.",
+        "hint": "注意 first bus 和 in her hand。"
+      },
+      {
+        "id": "d2",
+        "sentenceId": "s5",
+        "answer": "Then the traffic lights change, the streets fill with sound, and the day begins.",
+        "hint": "这句话由三个并列动作组成。"
+      }
+    ]
+  },
+  {
+    "id": "learning-mistakes",
+    "title": "How We Learn from Mistakes",
+    "description": "Why errors can be useful information instead of evidence of failure.",
+    "level": "C1",
+    "category": "Learning",
+    "accent": "美音",
+    "durationLabel": "约 28 秒",
+    "sentences": [
+      {
+        "id": "s1",
+        "text": "Mistakes are often treated as evidence that learning has failed.",
+        "translation": "错误常常被当作学习失败的证据。"
+      },
+      {
+        "id": "s2",
+        "text": "In fact, they can be the most useful information we receive.",
+        "translation": "事实上，它们可能是我们获得的最有用的信息。"
+      },
+      {
+        "id": "s3",
+        "text": "A mistake shows exactly where our understanding breaks down.",
+        "translation": "一个错误会准确显示我们的理解在哪里出现了断裂。"
+      },
+      {
+        "id": "s4",
+        "text": "When we review it without shame, we can ask a better question and adjust our approach.",
+        "translation": "当我们不带羞耻地回顾它时，就能提出更好的问题并调整方法。"
+      },
+      {
+        "id": "s5",
+        "text": "The goal is not to avoid every error, but to make each error teach us something we could not learn by staying comfortable.",
+        "translation": "目标不是避免每一个错误，而是让每个错误教会我们一些待在舒适区里学不到的东西。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What can a mistake show us?",
+        "options": [
+          "That we should stop learning.",
+          "Exactly where our understanding breaks down.",
+          "That talent matters more than practice."
+        ],
+        "correctIndex": 1,
+        "explanation": "The speaker describes mistakes as precise information about where understanding fails."
+      },
+      {
+        "id": "q2",
+        "question": "What is the speaker's goal?",
+        "options": [
+          "To avoid every possible error.",
+          "To stay comfortable while learning.",
+          "To let each error teach us something useful."
+        ],
+        "correctIndex": 2,
+        "explanation": "The final sentence says the goal is for each error to teach us something."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "d1",
+        "sentenceId": "s2",
+        "answer": "In fact, they can be the most useful information we receive.",
+        "hint": "In fact 后面表达的是转折。"
+      },
+      {
+        "id": "d2",
+        "sentenceId": "s3",
+        "answer": "A mistake shows exactly where our understanding breaks down.",
+        "hint": "注意 exactly 和 breaks down。"
+      }
+    ]
+  }
+]
